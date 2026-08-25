@@ -1,6 +1,6 @@
 # Chronometer
 
-An Ace2 timer-bar addon for tracking spell/event durations, curses, DoTs, HoTs, cooldowns, and racial/proc buffs — with live, server-accurate per-target tracking powered by [Nampower](https://github.com/Nampower/nampower).
+An Ace2 timer-bar addon for tracking spell/event durations, curses, DoTs, HoTs, cooldowns, and racial/proc buffs — with live, server-accurate per-target tracking powered by [Nampower](https://github.com/brues-code/nampower).
 
 This is a fork/continuation of the original Ace2 **Chronometer** addon, extended with a Nampower-driven multi-dot tracking system and a large set of display, targeting, and reliability improvements.
 
@@ -55,7 +55,7 @@ A dedicated settings tab for everything added on top of the original addon:
 
 1. Download or clone this repository.
 2. Place the folder in `Interface/AddOns/Chronometer`.
-3. Ensure [Nampower](https://github.com/Nampower/nampower) is installed for full per-target tracking; the addon degrades gracefully without it.
+3. Ensure [Nampower](https://github.com/brues-code/nampower/releases) is installed for full per-target tracking; the addon degrades gracefully without it.
 4. `/reload` or restart the client.
 
 ## Usage
