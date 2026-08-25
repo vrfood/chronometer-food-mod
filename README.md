@@ -1,4 +1,4 @@
-# Chronometer
+# Chronometer (food-mod)
 
 An Ace2 timer-bar addon for tracking spell/event durations, curses, DoTs, HoTs, cooldowns, and racial/proc buffs — with live, server-accurate per-target tracking powered by [Nampower](https://github.com/brues-code/nampower).
 
